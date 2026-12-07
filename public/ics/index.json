@@ -1,6 +1,6 @@
 {
   "calendarName": "WFH Calendar",
-  "generatedAt": "2026-12-01T19:11:35.358Z",
+  "generatedAt": "2026-12-07T18:39:13.656Z",
   "startDate": "2026-10-09",
   "endDate": "2027-12-31",
   "requestedEndDate": "2031-12-31",
@@ -212,8 +212,8 @@
     "coveredThrough": "2027-12-31",
     "latestVerifiedDate": "2027-12-31",
     "capped": true,
-    "lastCheck": "2026-11-30T18:33:41.146Z",
-    "lastSuccess": "2026-11-30T18:33:41.146Z",
+    "lastCheck": "2026-12-07T18:39:13.267Z",
+    "lastSuccess": "2026-12-07T18:39:13.267Z",
     "availableYears": [
       2023,
       2024,
